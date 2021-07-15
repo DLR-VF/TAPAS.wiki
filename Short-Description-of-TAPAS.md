@@ -1,0 +1,6 @@
+TAPAS (Travel Activity Pattern Simulation) is a microscopic transport demand generation model developed by the Institue of Transport Research at the German Aerospace Center (DLR). It is used to show the effects of demographic development, changing mobility costs or changing offers of mode choices in middle to long term scenarios. 
+
+Starting point of the demand generation in TAPAS is a synthetic population which is a relastic image of the population due to a basis social-economic and demographic person and household attributes. Used person attributes are the usaual characteristics like age, gender, employment status, drivers license and having a seasonal public transport ticket. In the context of a household we consider the availability of a car and for persons and households the financial and time budget. 
+
+In the course of the simulation each persons is assigned to a diary plan. The location and mode choice is done for each of the diary's activities. The eligible diaries are based on mobility surveys like the Mobilität in Deutschland (MiD, Mobility in Germany) [2008](http://www.mobilitaet-in-deutschland.de/mid2008-publikationen.html) or [2017](http://www.mobilitaet-in-deutschland.de/publikationen2017.html).
+
