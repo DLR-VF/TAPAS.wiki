@@ -11,4 +11,6 @@ After the creation of the location time trajectory a plausibility validation is 
 
 The resulting transport demand generation is outputted as trip chains and trips of each individual person together with many attributes like activity, mode, trip time, duration, distance etc. A later aggregation for the trip volume, person kilometers or mode kilometer and many more is possible. 
 
-
+A broad overview of the input data and the simulation process can be seen in the images in below (unfortunately in German only so far).
+[[/images/worddav238811cd0b7efaeaff46282c77c2856a.png]]
+[[/images/worddavcc2f19d20da020426d696aa6a4fbf5c9.png]]

@@ -18,4 +18,4 @@ Manual configuration:
    - It seems there is no difference for us between No diagrams and Use built-in class diagram generator
 - Run doxygen[.exe] TAPAS.doxyfile
 
-[[/images/worddav238811cd0b7efaeaff46282c77c2856a.png|text text]]
+
