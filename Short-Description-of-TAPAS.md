@@ -4,3 +4,11 @@ Starting point of the demand generation in TAPAS is a synthetic population which
 
 In the course of the simulation each persons is assigned to a diary plan. The location and mode choice is done for each of the diary's activities. The eligible diaries are based on mobility surveys like the Mobilität in Deutschland (MiD, Mobility in Germany) [2008](http://www.mobilitaet-in-deutschland.de/mid2008-publikationen.html) or [2017](http://www.mobilitaet-in-deutschland.de/publikationen2017.html).
 
+For the mode choice several methods are available like CHAID trees or multinomial logit models. Additional methods are possible to implemement too. 
+Considered for the mode choice are mode specific financial and temporal costs.
+
+After the creation of the location time trajectory a plausability validation is done considering the temporal and financial costs of the location changes. If necessary a reselection of locations, modes and ultimately a diary plan is done. 
+
+The resulting transport demand generation is outputted as trip chains and trips of each individual person together with many attributes like activity, mode, trip time, duration, distance etc. A later aggregation for the trip volume, person kilometers or mode kilometer and many more is possible. 
+
+
