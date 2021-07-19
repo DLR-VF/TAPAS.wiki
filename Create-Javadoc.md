@@ -19,3 +19,11 @@ Manual configuration:
 - Run doxygen[.exe] TAPAS.doxyfile
 
 
+# Upload Documentation to GitHub
+Note: do not add the created docs files to the master branch (or any feature branch). 
+We do the update of the docs manually for now. For the future an autmated update of the documentation is desired. 
+- Checkout (or clone into a new directory) the branch gh-pages `git checkout gh-pages`. 
+- Copy the created doc files to the gh-pages branch and add or update them 
+    - It is recommended to delete the docs branch before adding/copying the new doc files because old classes could have been removed from the TAPAS src and should be no longer in the documentation
+- Check if the documentation has the structure: root folder of TAPAS gh-pages branch -> docs -> html -> all doc files
+- Commit and push the gh-pages branch
