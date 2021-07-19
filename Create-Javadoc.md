@@ -27,3 +27,5 @@ We do the update of the docs manually for now. For the future an autmated update
     - It is recommended to delete the docs branch before adding/copying the new doc files because old classes could have been removed from the TAPAS src and should be no longer in the documentation
 - Check if the documentation has the structure: root folder of TAPAS gh-pages branch -> docs -> html -> all doc files
 - Commit and push the gh-pages branch
+
+The result can be seen [here](https://github.com/DLR-VF/TAPAS/wiki/TAPAS-Source-Code-Documentation). 
