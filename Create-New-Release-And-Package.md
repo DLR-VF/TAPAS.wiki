@@ -29,7 +29,7 @@ For more information see the GitHub [page](https://docs.github.com/en/actions/gu
 5. Tag the current commit with the release version. For example 
 `1.0.1`
    
-6. Publish the jar files to TAPAs GitHub packages with 
+6. Publish the jar files to TAPAS GitHub packages with 
 `gradlew.bat publish`
     This creates the jars (normal and fat) and publishes them to [GitHub](https://github.com/orgs/DLR-VF/packages?repo_name=TAPAS).
    
