@@ -15,10 +15,10 @@ For each simulation the following entries are displayed:
 - start date/time and end date/time
 - action button 
 
-| Belegung |   |   |  Zustand |              Aktion              |
+| State flags |   |   |  State |              Action              |
 |:--------:|:-:|:-:|:--------:|:--------------------------------:|
-| f        | f | f | STANDBY  | Setze die Simulation auf READY   |
-| t        | f | f | READY    | Setze die Simulation auf STANDBY |
-| t        | t | f | STARTED  | Setze die Simulation auf STANDBY |
-| t        | t | t | FINISHED | Lösche die Simulation            |
+| f        | f | f | STANDBY  | Set simulation to READY   |
+| t        | f | f | READY    | Set simulation to STANDBY |
+| t        | t | f | STARTED  | Set simulation to STANDBY |
+| t        | t | t | FINISHED | Delete simulation         |
 
