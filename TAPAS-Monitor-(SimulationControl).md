@@ -17,8 +17,8 @@ For each simulation the following entries are displayed:
 
 | r(eady) |  s(tarted) |  f(inished) |  State |              Action              |
 |:--------:|:-:|:-:|:--------:|:--------------------------------:|
-| f        | f | f | STANDBY  | Set simulation to READY   |
-| t        | f | f | READY    | Set simulation to STANDBY |
-| t        | t | f | STARTED  | Set simulation to STANDBY |
-| t        | t | t | FINISHED | Delete simulation         |
+| false       | false| false| STANDBY  | Set simulation to READY   |
+| true        | false| false| READY    | Set simulation to STANDBY |
+| true        | true | false| STARTED  | Set simulation to STANDBY |
+| true        | true | true | FINISHED | Delete simulation         |
 
