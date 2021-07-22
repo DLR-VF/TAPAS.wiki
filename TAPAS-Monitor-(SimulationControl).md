@@ -15,7 +15,7 @@ For each simulation the following entries are displayed:
 - start date/time and end date/time
 - action button 
 
-| State flags |   |   |  State |              Action              |
+| r(eady) |  s(tarted) |  f(inished) |  State |              Action              |
 |:--------:|:-:|:-:|:--------:|:--------------------------------:|
 | f        | f | f | STANDBY  | Set simulation to READY   |
 | t        | f | f | READY    | Set simulation to STANDBY |
