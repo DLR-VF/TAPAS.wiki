@@ -22,3 +22,17 @@ For each simulation the following entries are displayed:
 | true        | true | false| STARTED  | Set simulation to STANDBY |
 | true        | true | true | FINISHED | Delete simulation         |
 
+The table shows that the TAPAS Monitor cannot start a Simulation, but only mark the state of a simulation as _ready_.
+In this way the simulation servers know that the simulation is ready to be computed. 
+The simulations are processed in a _first come, first serve_ manner. 
+Displayed for each daemon are:
+- name and ip address
+- hash (to see if there are different versions of the simulation servers currently running)
+- online status
+- cpu load
+- number of available cores
+- time stamp of last update
+
+
+
+
