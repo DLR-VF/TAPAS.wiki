@@ -33,6 +33,18 @@ Displayed for each daemon are:
 - number of available cores
 - time stamp of last update
 
+## Running the TAPAS ControlCenter (SimulationControl)
+
+The SimulationControl center is a gui tool for managing your simulations and your simulation processes. If not already present it asks for a runtime.csv which contains the db server login information and more. An exemplary file is located in the data/Simulations folder.
+
+Start SimulationControl through
+
+`java -jar TAPAS-<version>-all.jar`
+
+or by declaring the main class 
+
+`java -cp TAPAS-<version>-all.jar de.dlr.ivf.tapas.runtime.client.SimulationControl`
+
 
 
 
