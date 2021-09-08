@@ -2,7 +2,9 @@
 A subdivision of the study area into smaller units is necessary to reflect spatial differences in travel demand. These spatial units are called Traffic Analysis Zones (TAZ). Usually they are homogeneous, for example, containing the same number of households but they can also correspond to administrative boundaries.
 
 # Population
+For each TAZ, non-aggregated population data are required. Each person is described by a set of socio-demographic information. A person within a synthetic population for TAPAS is mainly described by age, gender, and a status classification like children under 6 years, pupil, trainee, student, both full time and part time employed, unemployed or retired. In addition, information about available mobility options like owning a driver license or a public transport ticket is required. Household information comprises for example the number of persons, the total household income, a geocoded address, and the number of cars that belong to the household as well as the car features. Such detailed population data are usually not available, but have to be generated on the basis of empirical data and by suitable mathematical methods.
 
+The population data are stored in the tables _core_berlin_households_ and _core_berlin_persons_. It is possible to changed the table names. For this the parameters _DB_TABLE_HOUSEHOLDS_ and _DB_TABLE_PERSONS_ have to be adjusted in the config accordingly.
 
 # Locations
 Different activities that take place in specific locations set the population in motion. These locations are point features, which are characterized by their spatial information and further attributes. Data can be obtained from free and commercial data providers, as well as from public authorities, often being necessary to obtain them from different sources. After gathering the data, these have to be combined and harmonized in a TAPAS suitable format (i.e. a PostGIS table) to make possible their use for location choice.
