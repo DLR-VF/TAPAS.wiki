@@ -1,4 +1,8 @@
+# Spatial reference units
+A subdivision of the study area into smaller units is necessary to reflect spatial differences in travel demand. These spatial units are called Traffic Analysis Zones (TAZ). Usually they are homogeneous, for example, containing the same number of households but they can also correspond to administrative boundaries.
+
 # Population
+
 
 # Locations
 Different activities that take place in specific locations set the population in motion. These locations are point features, which are characterized by their spatial information and further attributes. Data can be obtained from free and commercial data providers, as well as from public authorities, often being necessary to obtain them from different sources. After gathering the data, these have to be combined and harmonized in a TAPAS suitable format (i.e. a PostGIS table) to make possible their use for location choice.
