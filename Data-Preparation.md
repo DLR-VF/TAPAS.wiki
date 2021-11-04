@@ -13,7 +13,55 @@ The table's name in the minimal database example is _core_berlin_locations_, alt
 
 Each location is then mapped to an activity type (the mapping takes place through the table _core_berlin_act_2_loc_code_). The same activity type can be carried out in different types of locations. Examples of this are the activity type shopping that includes the location types drugstore, supermarket or toy store, among others, or the location type school, which belongs to the activity types working and education. 
 
-# Travel Time Matrices 
+# Matrices 
+All matrices in TAPAS are stored row by row in one-dimensional arrays in a single database table. The table name is parameterizable when setting the **DB_TABLE_MATRICES** parameter. It is mandatory that the matices table is inside the core schema set by the **DB_SCHEMA_CORE** parameter.
+The minimum setup for such a matrices table would be:
+
+    CREATE TABLE myCoreScheme.myTapasMatrices(
+      matrix_name varchar,
+      matrix_values int[]
+    )
+
+Obviously an Id column and a primary key constraint are recommended.
+
+Suppose a travel time matrix as follows (numbers in parentheses indicate id's of traffic analysis zones):
+| O\D | (1) | (2) | (3) | (4) |
+|-----|-----|-----|-----|-----|
+| (1) | 0   | 2   | 2   | 6   |
+| (2) | 3   | 0   | 4   | 1   |
+| (3) | 1   | 4   | 0   | 1   |
+| (4) | 6   | 1   | 2   | 0   |
+
+In TAPAS such a matrix would look like the following array:
+[ 0,2,2,6, 3,0,4,1, 1,4,0,1, 6,1,2,0 ]
+
+Often input data for such a matrix comes in form of a table or as a csv-file with **start**, **end**, **value** columns.
+As a table example, consider the following in analogy to the table above:
+
+    CREATE TABLE myInputTravelTimes(
+      _start int,
+      _end int,
+      tt int
+    );
+
+The table data content:
+
+    INSERT INTO myInputTravelTimes VALUES
+      (1,1,0), (1,2,2), (1,3,2), (1,4,6),
+      (2,1,3), (2,2,0), (2,3,4), (2,4,1),
+      (3,1,1), (3,2,4), (3,3,0), (3,4,1),
+      (4,1,6), (4,2,1), (4,3,2), (4,4,0);
+
+Each tuple represents a row in the table and contains the id of the departure and destination zone as well as the average travel time. Putting this data into a TAPAS matrix is straight forward:
+
+    INSERT INTO myCoreScheme.myTapasMatrices
+    SELECT 'myMatrixName', array_agg(tt ORDER BY _start, _end)
+    FROM myInputTravelTimes;
+
+
+
+
+
 
 # Diary Plans
 The diaries are taken from the B1 dataset of the Mobilität in Deutschland (MiD, Mobility in Germany) surveys [2008](http://www.mobilitaet-in-deutschland.de/mid2008-publikationen.html) and [2017](http://www.mobilitaet-in-deutschland.de/publikationen2017.html).
